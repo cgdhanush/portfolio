@@ -1,11 +1,13 @@
+import Hero from "./components/Hero";
+import NavBar from "./components/NavBar";
 
 function App() {
- 
   return (
     <>
-     <h1>... hii</h1>
+      <NavBar />
+      <Hero />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
