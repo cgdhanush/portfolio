@@ -1,5 +1,19 @@
 {
   "name": "Dhanush C G",
   "role": "Java Full Stack Developer & Cybersecurity Enthusiast",
-  "description": "Building secure and scalable web applications using Java, Spring Boot, React, and TypeScript."
+  "description": "Building secure and scalable web applications using Java, Spring Boot, React, and TypeScript.",
+
+  "projects": [
+    {
+      "name": "VTU Internship Diary Automator",
+      "link": "https://github.com/cgdhanush/vtu-diary-auto-entry",
+      "start_date": "2026-04",
+      "summary": "Tech Stack: Python, FastAPI, React.js, OpenRouter AI",
+      "highlights": [
+        "Built a Python automation tool to eliminate repetitive manual data entry by auto-generating and submitting structured form entries via web requests.",
+        "Integrated the OpenRouter AI API for dynamic content generation based on domain-specific inputs and date ranges.",
+        "Implemented secure authentication, error handling, and built-in request delays to ensure reliable and rate-safe automated submissions."
+      ]
+    }
+  ]
 }
