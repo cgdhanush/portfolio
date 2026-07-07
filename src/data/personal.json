@@ -15,5 +15,21 @@
         "Implemented secure authentication, error handling, and built-in request delays to ensure reliable and rate-safe automated submissions."
       ]
     }
+  ],
+
+  "experience": [
+    {
+      "company": "Rooman Technologies",
+      "position": "Cyber Security Intern",
+      "start_date": "2026-02",
+      "end_date": "2026-05",
+      "highlights": [
+        "Monitored and analyzed security events and alerts using Splunk (SIEM), performing initial triage to flag anomalies and potential indicators of compromise across systems and network traffic.",
+        "Conducted security assessments and risk analysis on simulated environments, evaluating threats and identifying vulnerabilities against established security criteria.",
+        "Documented findings from log analysis and malware sample review to support incident identification and escalation decisions.",
+        "Maintained routine security monitoring reports and automated recurring log-review checks using Python, improving triage turnaround time.",
+        "Gained foundational exposure to cloud security controls and best practices supporting enterprise security operations."
+      ]
+    }
   ]
 }
