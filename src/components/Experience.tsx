@@ -1,5 +1,14 @@
 import personal from "../data/personal.json";
-function Exp({ company, position, start_date, end_date, highlights }) {
+
+interface Prop {
+  company: string;
+  position: string;
+  start_date: string;
+  end_date: string;
+  highlights: string[];
+}
+
+function Exp({ company, position, start_date, end_date, highlights }: Prop) {
   return (
     <>
       <h1>{company}</h1>
@@ -17,14 +26,14 @@ function Exp({ company, position, start_date, end_date, highlights }) {
   );
 }
 function Experience() {
-  const experience = personal.experience;
+  const experience: Prop[] = personal.experience;
   return (
-    <>
+    <div className="border ">
       <h1>Experience</h1>
       {experience.map((data, index) => (
         <Exp key={index} {...data} />
       ))}
-    </>
+    </div>
   );
 }
 
