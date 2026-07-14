@@ -1,8 +1,16 @@
 import personal from "../data/personal.json";
 
-function Project({ name, link, start_date, summary, highlights }) {
+interface Props {
+  name: string;
+  link: string;
+  start_date: string;
+  summary: string;
+  highlights: string[];
+}
+
+function Project({ name, link, start_date, summary, highlights }: Props) {
   return (
-    <div>
+    <div >
       <h2>
         {name} <a href={link}>GitHub</a>
       </h2>
@@ -20,7 +28,7 @@ function Project({ name, link, start_date, summary, highlights }) {
 }
 
 function Projects() {
-  const projectsData = personal.projects;
+  const projectsData: Props[] = personal.projects;
 
   return (
     <>
