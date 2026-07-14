@@ -7,10 +7,9 @@ interface Props {
   summary: string;
   highlights: string[];
 }
-
 function Project({ name, link, start_date, summary, highlights }: Props) {
   return (
-    <div >
+    <div className="max-w-lg rounded-base border border-default">
       <h2>
         {name} <a href={link}>GitHub</a>
       </h2>
@@ -18,7 +17,7 @@ function Project({ name, link, start_date, summary, highlights }: Props) {
       <p>{start_date}</p>
       <p>{summary}</p>
 
-      <ul>
+      <ul className="list-disc space-y-2 pl-5">
         {highlights.map((highlight, index) => (
           <li key={index}>{highlight}</li>
         ))}
@@ -33,10 +32,12 @@ function Projects() {
   return (
     <>
       <h1>Projects</h1>
-
-      {projectsData.map((projectData, index) => (
-        <Project key={index} {...projectData} />
-      ))}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {" "}
+        {projectsData.map((projectData, index) => (
+          <Project key={index} {...projectData} />
+        ))}
+      </div>
     </>
   );
 }
