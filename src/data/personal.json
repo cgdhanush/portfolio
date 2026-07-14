@@ -14,6 +14,19 @@
         "Integrated the OpenRouter AI API for dynamic content generation based on domain-specific inputs and date ranges.",
         "Implemented secure authentication, error handling, and built-in request delays to ensure reliable and rate-safe automated submissions."
       ]
+    },
+    {
+      "name": "GhostNet-Honeypot",
+      "link": "https://github.com/cgdhanush/GhostNet-Honeypot",
+      "start_date": "2026-04",
+      "summary": "Tech Stack: Python, MongoDB, Docker, SSH, CLI",
+      "highlights": [
+        "Built a honeypot framework to continuously capture and analyze real-world attacker behavior, supporting threat detection and triage practice.",
+        "Simulated an SSH service to capture intrusion attempts, analyzing connection-level behavior to assess attacker techniques.",
+        "Designed structured, analytics-ready logging in MongoDB to support security review and reporting.",
+        "Built CLI-based controls and a web monitoring interface to track and assess ongoing security events in real time.",
+        "Used Docker to create repeatable, isolated testing environments for safe, controlled security analysis."
+      ]
     }
   ],
 
